@@ -1,0 +1,13 @@
+{
+  "name": "gyankul-yt-server",
+  "version": "1.0.0",
+  "description": "Gyankul Studies YouTube Offline Stream Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
